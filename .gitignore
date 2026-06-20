@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Ignore everything in cache/ EXCEPT the two small derived files the app needs
+# to boot on a host (the 28k raw CSVs are never committed; result caches are
+# regenerated on demand at runtime).
+cache/*
+!cache/listeners_raw.parquet
+!cache/names.parquet
